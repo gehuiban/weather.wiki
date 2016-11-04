@@ -1,5 +1,5 @@
 # Items of Consideration
-1. Do not use third party libraries in any form.
+1. **Do not** use third party libraries in any form.
 2. It is highly recommended that you write the app using Java
 3. While the app is portrait only, be sure to handle all of the various sizes of
 phones
